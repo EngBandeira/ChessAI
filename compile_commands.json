@@ -1,0 +1,116 @@
+[
+  {
+    "file": "src/main.cpp",
+    "arguments": [
+      "g++",
+      "-std=c++17",
+      "-Wall",
+      "-Wno-unused",
+      "-Iinclude",
+      "-I.",
+      "-g",
+      "-ggdb",
+      "src/main.cpp",
+      "-c",
+      "-o",
+      "build/src_main.o"
+    ],
+    "directory": "/home/bandeira/Documents/GIT/Chess",
+    "output": "build/src_main.o"
+  },
+  {
+    "file": "src/render.cpp",
+    "arguments": [
+      "g++",
+      "-std=c++17",
+      "-Wall",
+      "-Wno-unused",
+      "-Iinclude",
+      "-I.",
+      "-g",
+      "-ggdb",
+      "src/render.cpp",
+      "-c",
+      "-o",
+      "build/src_render.o"
+    ],
+    "directory": "/home/bandeira/Documents/GIT/Chess",
+    "output": "build/src_render.o"
+  },
+  {
+    "file": "src/utils.cpp",
+    "arguments": [
+      "g++",
+      "-std=c++17",
+      "-Wall",
+      "-Wno-unused",
+      "-Iinclude",
+      "-I.",
+      "-g",
+      "-ggdb",
+      "src/utils.cpp",
+      "-c",
+      "-o",
+      "build/src_utils.o"
+    ],
+    "directory": "/home/bandeira/Documents/GIT/Chess",
+    "output": "build/src_utils.o"
+  },
+  {
+    "file": "src/ui.cpp",
+    "arguments": [
+      "g++",
+      "-std=c++17",
+      "-Wall",
+      "-Wno-unused",
+      "-Iinclude",
+      "-I.",
+      "-g",
+      "-ggdb",
+      "src/ui.cpp",
+      "-c",
+      "-o",
+      "build/src_ui.o"
+    ],
+    "directory": "/home/bandeira/Documents/GIT/Chess",
+    "output": "build/src_ui.o"
+  },
+  {
+    "file": "src/common.cpp",
+    "arguments": [
+      "g++",
+      "-std=c++17",
+      "-Wall",
+      "-Wno-unused",
+      "-Iinclude",
+      "-I.",
+      "-g",
+      "-ggdb",
+      "src/common.cpp",
+      "-c",
+      "-o",
+      "build/src_common.o"
+    ],
+    "directory": "/home/bandeira/Documents/GIT/Chess",
+    "output": "build/src_common.o"
+  },
+  {
+    "file": "src/log.cpp",
+    "arguments": [
+      "g++",
+      "-std=c++17",
+      "-Wall",
+      "-Wno-unused",
+      "-Iinclude",
+      "-I.",
+      "-g",
+      "-ggdb",
+      "src/log.cpp",
+      "-c",
+      "-o",
+      "build/src_log.o"
+    ],
+    "directory": "/home/bandeira/Documents/GIT/Chess",
+    "output": "build/src_log.o"
+  }
+]
